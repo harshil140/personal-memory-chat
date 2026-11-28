@@ -1,0 +1,34 @@
+# secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# node / build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# local tools and OS files
+.claude/
+.cache/
+*.log
+.DS_Store
+Thumbs.db
+
+# project data (never commit)
+db/
+chatgpt-export/
+*.sqlite
+*.sqlite-*
+*.json.gz
+profile.md
